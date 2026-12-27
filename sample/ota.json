@@ -1,0 +1,1933 @@
+{
+ "gov_code": "10205",
+ "lg_code_6": "102059",
+ "pref_code": "10",
+ "pref_name": "群馬県",
+ "muni_name": "太田市",
+ "layers": {
+  "base01": {
+   "indicators": {
+    "official_url": {
+     "value": "https://www.city.ota.gunma.jp/",
+     "source": "各自治体公式ウェブサイト",
+     "reference_date": "2026-12-13"
+    },
+    "area_km2": {
+     "value": 175.54,
+     "source": "国土地理院「全国都道府県市区町村別面積調」",
+     "reference_date": "2026-12-13"
+    },
+    "aging_rate_pct": {
+     "value": 26.8,
+     "source": "総務省統計局「令和7年国勢調査」",
+     "reference_date": "2026-12-13"
+    },
+    "pop_census2025_total": {
+     "value": 219322,
+     "source": "総務省統計局「令和7年国勢調査」",
+     "reference_date": "2026-12-13"
+    },
+    "households_census2025": {
+     "value": 96436,
+     "source": "総務省統計局「令和7年国勢調査」",
+     "reference_date": "2026-12-13"
+    },
+    "pop_census2025_version": {
+     "value": "確報",
+     "source": "総務省統計局「令和7年国勢調査」",
+     "reference_date": "2026-12-13"
+    },
+    "area_ref_date": {
+     "value": "2026-07-01",
+     "source": "国土地理院「全国都道府県市区町村別面積調」",
+     "reference_date": "2026-12-13"
+    }
+   }
+  },
+  "infrastructure_F1": {
+   "indicators": {
+    "road_actual_length_m": {
+     "item_name": "道路・実延長",
+     "unit": "m",
+     "value_type": "公表値",
+     "source": "総務省 令和6年度公共施設状況調査 表2（e-Stat 000040442016）",
+     "reference_date": "2024年度末（2025-03-31）",
+     "stage": "第1段",
+     "value": 2565876,
+     "verification_status": "VERIFIED"
+    },
+    "road_area_sqm": {
+     "item_name": "道路・面積",
+     "unit": "㎡",
+     "value_type": "公表値",
+     "source": "総務省 令和6年度公共施設状況調査 表2（e-Stat 000040442016）",
+     "reference_date": "2024年度末（2025-03-31）",
+     "stage": "第1段",
+     "value": 13743724,
+     "verification_status": "VERIFIED"
+    },
+    "waste_total_t": {
+     "item_name": "ごみ総排出量",
+     "unit": "t",
+     "value_type": "公表値",
+     "source": "環境省 令和6年度一般廃棄物処理実態調査（01.xlsx ごみ処理概要）",
+     "reference_date": "2024年度実績",
+     "stage": "第1段",
+     "value": 76757,
+     "verification_status": "VERIFIED"
+    },
+    "waste_per_capita_day_g": {
+     "item_name": "1人1日当たりごみ排出量",
+     "unit": "g/人・日",
+     "value_type": "公表値",
+     "source": "環境省 令和6年度一般廃棄物処理実態調査（01.xlsx ごみ処理概要）",
+     "reference_date": "2024年度実績",
+     "stage": "第1段",
+     "value": 943.7,
+     "verification_status": "VERIFIED"
+    },
+    "waste_recycling_rate_pct": {
+     "item_name": "ごみリサイクル率（R）",
+     "unit": "%",
+     "value_type": "公表値",
+     "source": "環境省 令和6年度一般廃棄物処理実態調査（01.xlsx ごみ処理概要）",
+     "reference_date": "2024年度実績",
+     "stage": "第1段",
+     "value": 19.15,
+     "verification_status": "VERIFIED"
+    },
+    "waste_final_disposal_t": {
+     "item_name": "ごみ最終処分量",
+     "unit": "t",
+     "value_type": "公表値",
+     "source": "環境省 令和6年度一般廃棄物処理実態調査（01.xlsx ごみ処理概要）",
+     "reference_date": "2024年度実績",
+     "stage": "第1段",
+     "value": 5883,
+     "verification_status": "VERIFIED"
+    },
+    "urban_park_count": {
+     "item_name": "都市公園合計・箇所数",
+     "unit": "箇所",
+     "value_type": "公表値",
+     "source": "国土交通省 令和6年度末都市公園等整備現況調査（05_R06.xlsx 市町村別）",
+     "reference_date": "2025-03-31",
+     "stage": "第1段",
+     "value": 235,
+     "verification_status": "VERIFIED"
+    },
+    "urban_park_area_ha": {
+     "item_name": "都市公園合計・面積",
+     "unit": "ha",
+     "value_type": "公表値",
+     "source": "国土交通省 令和6年度末都市公園等整備現況調査（05_R06.xlsx 市町村別）",
+     "reference_date": "2025-03-31",
+     "stage": "第1段",
+     "value": 273.2437,
+     "verification_status": "VERIFIED"
+    },
+    "urban_park_per_capita_sqm": {
+     "item_name": "1人当たり都市公園面積",
+     "unit": "㎡/人",
+     "value_type": "公表値",
+     "source": "国土交通省 令和6年度末都市公園等整備現況調査（05_R06.xlsx 市町村別）",
+     "reference_date": "2025-03-31",
+     "stage": "第1段",
+     "value": 13.59,
+     "verification_status": "VERIFIED"
+    },
+    "city_planning_area_ha": {
+     "item_name": "都市計画区域面積",
+     "unit": "ha",
+     "value_type": "公表値",
+     "source": "国土交通省 令和6年度末都市公園等整備現況調査（05_R06.xlsx 市町村別）",
+     "reference_date": "2025-03-31",
+     "stage": "第1段",
+     "value": 15457.0,
+     "verification_status": "VERIFIED"
+    },
+    "ftth_coverage_ratio": {
+     "item_name": "FTTH世帯カバー率（原表0-1小数）",
+     "unit": "比率（0-1）",
+     "value_type": "公表値",
+     "source": "総務省 令和6年度末FTTH世帯カバー率（001088904.xlsx 市区町村）",
+     "reference_date": "2025-03-31",
+     "stage": "第1段",
+     "value": 0.959313,
+     "verification_status": "VERIFIED"
+    },
+    "wastewater_coverage_pct": {
+     "item_name": "汚水処理人口普及率",
+     "unit": "%",
+     "value_type": "公表値",
+     "source": "国交省・農水省・環境省 令和7年度末 汚水処理人口普及状況（002026897.pdf）",
+     "reference_date": "2026-03-31",
+     "stage": "第2段",
+     "value": 91.6,
+     "verification_status": "VERIFIED"
+    },
+    "sewerage_coverage_pct": {
+     "item_name": "下水道処理人口普及率",
+     "unit": "%",
+     "value_type": "公表値",
+     "source": "国交省・農水省・環境省 令和7年度末 汚水処理人口普及状況（002026897.pdf）",
+     "reference_date": "2026-03-31",
+     "stage": "第2段",
+     "value": 51.9,
+     "verification_status": "VERIFIED"
+    },
+    "urbanization_promotion_area_ha": {
+     "item_name": "市街化区域面積（単独区域）",
+     "unit": "ha",
+     "value_type": "公表値",
+     "source": "国土交通省 令和7年都市計画現況調査（(二)都市別一覧.csv）",
+     "reference_date": "2025-03-31",
+     "stage": "第2段",
+     "value": 0,
+     "verification_status": "VERIFIED"
+    },
+    "urbanization_control_area_ha": {
+     "item_name": "市街化調整区域面積（単独区域）",
+     "unit": "ha",
+     "value_type": "公表値",
+     "source": "国土交通省 令和7年都市計画現況調査（(二)都市別一覧.csv）",
+     "reference_date": "2025-03-31",
+     "stage": "第2段",
+     "value": 0,
+     "verification_status": "VERIFIED"
+    },
+    "did_area_r2_ha": {
+     "item_name": "人口集中地区（DID）面積（単独区域・R2国調）",
+     "unit": "ha",
+     "value_type": "公表値",
+     "source": "国土交通省 令和7年都市計画現況調査（(二)都市別一覧.csv）",
+     "reference_date": "2020-10-01",
+     "stage": "第2段",
+     "value": 0,
+     "verification_status": "VERIFIED"
+    },
+    "elec_demand_hv_1000kwh": {
+     "item_name": "電力需要量（特別高圧・高圧）",
+     "unit": "1,000kWh",
+     "value_type": "公表値",
+     "source": "資源エネルギー庁 電力調査統計 6-(1) 市町村別需要電力量（6-1-2025.xlsx）",
+     "reference_date": "2025年度（2026-10-30公表）",
+     "stage": "第3段",
+     "value": 1570569,
+     "verification_status": "VERIFIED"
+    },
+    "elec_demand_lv_1000kwh": {
+     "item_name": "電力需要量（低圧）",
+     "unit": "1,000kWh",
+     "value_type": "公表値",
+     "source": "資源エネルギー庁 電力調査統計 6-(1) 市町村別需要電力量（6-1-2025.xlsx）",
+     "reference_date": "2025年度（2026-10-30公表）",
+     "stage": "第3段",
+     "value": 573121,
+     "verification_status": "VERIFIED"
+    },
+    "elec_demand_total_1000kwh": {
+     "item_name": "電力需要量（合計）",
+     "unit": "1,000kWh",
+     "value_type": "公表値",
+     "source": "資源エネルギー庁 電力調査統計 6-(1) 市町村別需要電力量（6-1-2025.xlsx）",
+     "reference_date": "2025年度（2026-10-30公表）",
+     "stage": "第3段",
+     "value": 2143690,
+     "verification_status": "VERIFIED"
+    },
+    "elec_reverse_hydro_1000kwh": {
+     "item_name": "逆潮流量（水力）",
+     "unit": "1,000kWh",
+     "value_type": "公表値",
+     "source": "資源エネルギー庁 電力調査統計 6-(2) 市町村別逆潮流量（6-2-2025.xlsx）",
+     "reference_date": "2025年度（2026-10-30公表）",
+     "stage": "第3段",
+     "value": 1162,
+     "verification_status": "VERIFIED"
+    },
+    "elec_reverse_wind_1000kwh": {
+     "item_name": "逆潮流量（風力）",
+     "unit": "1,000kWh",
+     "value_type": "公表値",
+     "source": "資源エネルギー庁 電力調査統計 6-(2) 市町村別逆潮流量（6-2-2025.xlsx）",
+     "reference_date": "2025年度（2026-10-30公表）",
+     "stage": "第3段",
+     "value": 0,
+     "verification_status": "VERIFIED"
+    },
+    "elec_reverse_solar_1000kwh": {
+     "item_name": "逆潮流量（太陽光）",
+     "unit": "1,000kWh",
+     "value_type": "公表値",
+     "source": "資源エネルギー庁 電力調査統計 6-(2) 市町村別逆潮流量（6-2-2025.xlsx）",
+     "reference_date": "2025年度（2026-10-30公表）",
+     "stage": "第3段",
+     "value": 364325,
+     "verification_status": "VERIFIED"
+    },
+    "night_soil_treated_kl": {
+     "item_name": "し尿処理量（し尿＋浄化槽汚泥＋自家処理量）",
+     "unit": "kL",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 1405040300000010010）",
+     "reference_date": "2022年度",
+     "stage": "第4段",
+     "value": 65861,
+     "verification_status": "VERIFIED"
+    },
+    "non_flush_pop": {
+     "item_name": "非水洗化人口",
+     "unit": "人",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 1405030200000010010）",
+     "reference_date": "2023年",
+     "stage": "第4段",
+     "value": 6970,
+     "verification_status": "VERIFIED"
+    },
+    "flush_rate_septic_pct": {
+     "item_name": "水洗化率（浄化槽人口）",
+     "unit": "%",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 1405030300000020010）",
+     "reference_date": "2023年",
+     "stage": "第4段",
+     "value": 47.9,
+     "verification_status": "VERIFIED"
+    },
+    "waste_planned_collection_pop": {
+     "item_name": "ごみ計画収集人口",
+     "unit": "人",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 1405050600000010010）",
+     "reference_date": "2023年",
+     "stage": "第4段",
+     "value": 222484,
+     "verification_status": "VERIFIED"
+    },
+    "zoning_area_ha": {
+     "item_name": "用途地域面積",
+     "unit": "ha",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 1405060200000010010）",
+     "reference_date": "2024年",
+     "stage": "第4段",
+     "value": 4644.0,
+     "verification_status": "VERIFIED"
+    },
+    "kominkan_count": {
+     "item_name": "公民館数",
+     "unit": "館",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 1202010200000010010）",
+     "reference_date": "2021年",
+     "stage": "第4段",
+     "value": 15,
+     "verification_status": "VERIFIED"
+    },
+    "library_count": {
+     "item_name": "図書館数",
+     "unit": "館",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 1202010400000010010）",
+     "reference_date": "2021年",
+     "stage": "第4段",
+     "value": 5,
+     "verification_status": "VERIFIED"
+    },
+    "hospital_count": {
+     "item_name": "病院数",
+     "unit": "施設",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（医療施設調査）（指標コード: 1505020000000010000）",
+     "reference_date": "2023年",
+     "stage": "第4段",
+     "value": 11,
+     "verification_status": "VERIFIED"
+    },
+    "clinic_count": {
+     "item_name": "一般診療所数",
+     "unit": "施設",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 1505020300000010010）",
+     "reference_date": "2023年",
+     "stage": "第4段",
+     "value": 152,
+     "verification_status": "VERIFIED"
+    },
+    "hospital_beds_count": {
+     "item_name": "病院病床数",
+     "unit": "床",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 1505030000000010000）",
+     "reference_date": "2023年",
+     "stage": "第4段",
+     "value": 2306,
+     "verification_status": "VERIFIED"
+    },
+    "kindergarten_count": {
+     "item_name": "幼稚園数",
+     "unit": "園",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（学校基本調査）（指標コード: 1201010100000010000）",
+     "reference_date": "2025年",
+     "stage": "第5段",
+     "value": 6,
+     "verification_status": "VERIFIED"
+    },
+    "elementary_school_count": {
+     "item_name": "小学校数",
+     "unit": "校",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（学校基本調査）（指標コード: 1201010300000010000）",
+     "reference_date": "2025年",
+     "stage": "第5段",
+     "value": 25,
+     "verification_status": "VERIFIED"
+    },
+    "junior_high_school_count": {
+     "item_name": "中学校数",
+     "unit": "校",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（学校基本調査）（指標コード: 1201010400000010000）",
+     "reference_date": "2025年",
+     "stage": "第5段",
+     "value": 17,
+     "verification_status": "VERIFIED"
+    },
+    "nursery_total_count": {
+     "item_name": "保育所等数（社会福祉施設等調査）",
+     "unit": "所",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会福祉施設等調査）（指標コード: 1503060101000010011）",
+     "reference_date": "2023年",
+     "stage": "第5段",
+     "value": 22,
+     "verification_status": "VERIFIED"
+    },
+    "nursery_public_count": {
+     "item_name": "公営保育所等数",
+     "unit": "所",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 1503060101000010021）",
+     "reference_date": "2023年",
+     "stage": "第5段",
+     "value": 0,
+     "verification_status": "VERIFIED"
+    },
+    "roken_facility_count": {
+     "item_name": "介護老人保健施設数",
+     "unit": "所",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 1503010100000010011）",
+     "reference_date": "2023年",
+     "stage": "第5段",
+     "value": 10,
+     "verification_status": "VERIFIED"
+    },
+    "tokuyo_facility_count": {
+     "item_name": "介護老人福祉施設数",
+     "unit": "所",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 1503040100000010031）",
+     "reference_date": "2023年",
+     "stage": "第5段",
+     "value": 19,
+     "verification_status": "VERIFIED"
+    },
+    "paid_nursing_home_count": {
+     "item_name": "有料老人ホーム数",
+     "unit": "所",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 1503040100000010161）",
+     "reference_date": "2023年",
+     "stage": "第5段",
+     "value": 43,
+     "verification_status": "VERIFIED"
+    },
+    "housing_total_units": {
+     "item_name": "住宅数",
+     "unit": "戸",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（住宅・土地統計調査）（指標コード: 0801010100000010000）",
+     "reference_date": "2023年",
+     "stage": "第5段",
+     "value": 108290,
+     "verification_status": "VERIFIED"
+    },
+    "housing_occupied_units": {
+     "item_name": "居住世帯あり住宅数",
+     "unit": "戸",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（住宅・土地統計調査）（指標コード: 0801010101000010010）",
+     "reference_date": "2023年",
+     "stage": "第5段",
+     "value": 92770,
+     "verification_status": "VERIFIED"
+    },
+    "housing_vacant_units": {
+     "item_name": "空き家数",
+     "unit": "戸",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 0801010101000010040）",
+     "reference_date": "2023年",
+     "stage": "第5段",
+     "value": 15070,
+     "verification_status": "VERIFIED"
+    },
+    "housing_vacancy_rate_pct": {
+     "item_name": "空き家比率",
+     "unit": "%",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 0801010101000020040）",
+     "reference_date": "2023年度",
+     "stage": "第5段",
+     "value": 13.92,
+     "verification_status": "VERIFIED"
+    },
+    "rail_station_line_count": {
+     "item_name": "鉄道駅数（路線別延べ・N02-25）",
+     "unit": "駅",
+     "value_type": "空間結合集計値",
+     "source": "国土交通省 国土数値情報 N02-25（鉄道データ）× N03-20250101（行政区域）空間結合",
+     "reference_date": "2025年度",
+     "stage": "第6段",
+     "value": 11,
+     "verification_status": "VERIFIED"
+    },
+    "rail_station_group_count": {
+     "item_name": "鉄道駅数（駅グループユニーク・N02-25）",
+     "unit": "駅",
+     "value_type": "空間結合集計値",
+     "source": "国土交通省 国土数値情報 N02-25（鉄道データ）× N03-20250101（行政区域）空間結合",
+     "reference_date": "2025年度",
+     "stage": "第6段",
+     "value": 9,
+     "verification_status": "VERIFIED"
+    },
+    "rail_line_count": {
+     "item_name": "乗り入れ鉄道路線数（事業者×路線・N02-25）",
+     "unit": "路線",
+     "value_type": "空間結合集計値",
+     "source": "国土交通省 国土数値情報 N02-25（鉄道データ）× N03-20250101（行政区域）空間結合",
+     "reference_date": "2025年度",
+     "stage": "第6段",
+     "value": 3,
+     "verification_status": "VERIFIED"
+    },
+    "bus_stop_count": {
+     "item_name": "バス停留所数（P11-22）",
+     "unit": "箇所",
+     "value_type": "空間結合集計値",
+     "source": "国土交通省 国土数値情報 P11-22（バス停留所）× N03-20250101（行政区域）空間結合",
+     "reference_date": "2022年度",
+     "stage": "第6段",
+     "value": 151,
+     "verification_status": "VERIFIED"
+    }
+   },
+   "note": "公的統計で機械取得できた48項目。上水道普及率・道路舗装率・都市ガス普及率等は市区町村単位の公的統計が無く未収録"
+  },
+  "industry_workplace_I1": {
+   "by_industry": {
+    "A": {
+     "sector": "第一次",
+     "establishments": {
+      "value": 55,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "employees": {
+      "value": 627,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "B": {
+     "sector": "第一次",
+     "establishments": {
+      "value": 0,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "employees": {
+      "value": 0,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "C": {
+     "sector": "第二次",
+     "establishments": {
+      "value": 0,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "employees": {
+      "value": 0,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "D": {
+     "sector": "第二次",
+     "establishments": {
+      "value": 890,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "employees": {
+      "value": 5826,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "E": {
+     "sector": "第二次",
+     "establishments": {
+      "value": 1405,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "employees": {
+      "value": 45350,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "F": {
+     "sector": "第三次",
+     "establishments": {
+      "value": 43,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "employees": {
+      "value": 386,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "G": {
+     "sector": "第三次",
+     "establishments": {
+      "value": 64,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "employees": {
+      "value": 922,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "H": {
+     "sector": "第三次",
+     "establishments": {
+      "value": 325,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "employees": {
+      "value": 7793,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "I": {
+     "sector": "第三次",
+     "establishments": {
+      "value": 2120,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "employees": {
+      "value": 19637,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "J": {
+     "sector": "第三次",
+     "establishments": {
+      "value": 144,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "employees": {
+      "value": 2011,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "K": {
+     "sector": "第三次",
+     "establishments": {
+      "value": 689,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "employees": {
+      "value": 1979,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "L": {
+     "sector": "第三次",
+     "establishments": {
+      "value": 336,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "employees": {
+      "value": 2897,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "M": {
+     "sector": "第三次",
+     "establishments": {
+      "value": 875,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "employees": {
+      "value": 7391,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "N": {
+     "sector": "第三次",
+     "establishments": {
+      "value": 781,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "employees": {
+      "value": 3534,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "O": {
+     "sector": "第三次",
+     "establishments": {
+      "value": 344,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "employees": {
+      "value": 5626,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "P": {
+     "sector": "第三次",
+     "establishments": {
+      "value": 775,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "employees": {
+      "value": 11934,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "Q": {
+     "sector": "第三次",
+     "establishments": {
+      "value": 36,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "employees": {
+      "value": 370,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "R": {
+     "sector": "第三次",
+     "establishments": {
+      "value": 673,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "employees": {
+      "value": 11699,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "S": {
+     "sector": "第三次",
+     "establishments": {
+      "value": 59,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "employees": {
+      "value": 1944,
+      "source": "経済センサス‐活動調査 2021（令和3年）第9-1A表・第9-1B表",
+      "reference_date": "2021-06-01"
+     },
+     "verification_status": "VERIFIED"
+    }
+   }
+  },
+  "industry_money_I1b": {
+   "by_industry": {
+    "AR": {
+     "industry_name": "全産業（S_公務を除く）",
+     "sector": "総数",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "missing_status": "公表なし"
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 635955
+     },
+     "verification_status": "VERIFIED"
+    },
+    "AB": {
+     "industry_name": "農林漁業",
+     "sector": "第1次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 11569
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 1788
+     },
+     "verification_status": "VERIFIED"
+    },
+    "C": {
+     "industry_name": "鉱業，採石業，砂利採取業",
+     "sector": "第2次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "missing_status": "該当なし"
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "missing_status": "該当なし"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "D": {
+     "industry_name": "建設業",
+     "sector": "第2次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "missing_status": "公表なし"
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 36320
+     },
+     "verification_status": "VERIFIED"
+    },
+    "E": {
+     "industry_name": "製造業",
+     "sector": "第2次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 2314295
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 307686
+     },
+     "verification_status": "VERIFIED"
+    },
+    "F": {
+     "industry_name": "電気・ガス・熱供給・水道業",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "missing_status": "公表なし"
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 5138
+     },
+     "verification_status": "VERIFIED"
+    },
+    "G": {
+     "industry_name": "情報通信業",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "missing_status": "公表なし"
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 6721
+     },
+     "verification_status": "VERIFIED"
+    },
+    "H": {
+     "industry_name": "運輸業，郵便業",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "missing_status": "公表なし"
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 34930
+     },
+     "verification_status": "VERIFIED"
+    },
+    "I": {
+     "industry_name": "卸売業，小売業",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 947590
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 93749
+     },
+     "verification_status": "VERIFIED"
+    },
+    "J": {
+     "industry_name": "金融業，保険業",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "missing_status": "公表なし"
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 16806
+     },
+     "verification_status": "VERIFIED"
+    },
+    "K": {
+     "industry_name": "不動産業，物品賃貸業",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 54452
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 9599
+     },
+     "verification_status": "VERIFIED"
+    },
+    "L": {
+     "industry_name": "学術研究，専門・技術サービス業",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 33339
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 18139
+     },
+     "verification_status": "VERIFIED"
+    },
+    "M": {
+     "industry_name": "宿泊業，飲食サービス業",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 33994
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 10765
+     },
+     "verification_status": "VERIFIED"
+    },
+    "N": {
+     "industry_name": "生活関連サービス業，娯楽業",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 60993
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 7256
+     },
+     "verification_status": "VERIFIED"
+    },
+    "O": {
+     "industry_name": "教育，学習支援業",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "missing_status": "公表なし"
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 9680
+     },
+     "verification_status": "VERIFIED"
+    },
+    "P": {
+     "industry_name": "医療，福祉",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 73568
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 41036
+     },
+     "verification_status": "VERIFIED"
+    },
+    "Q": {
+     "industry_name": "複合サービス事業",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "missing_status": "公表なし"
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 1631
+     },
+     "verification_status": "VERIFIED"
+    },
+    "R": {
+     "industry_name": "サービス業（他に分類されないもの）",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "missing_status": "公表なし"
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 34710
+     },
+     "verification_status": "VERIFIED"
+    },
+    "G1": {
+     "industry_name": "情報通信業（通信業，放送業，映像・音声・文字情報制作業）",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "missing_status": "公表なし"
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 297
+     },
+     "verification_status": "VERIFIED"
+    },
+    "G2": {
+     "industry_name": "情報通信業（情報サービス業，インターネット附随サービス業）",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 16799
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 6423
+     },
+     "verification_status": "VERIFIED"
+    },
+    "O1": {
+     "industry_name": "教育，学習支援業（学校教育）",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "missing_status": "公表なし"
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 7065
+     },
+     "verification_status": "VERIFIED"
+    },
+    "O2": {
+     "industry_name": "教育，学習支援業（その他の教育，学習支援業）",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 4277
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 2615
+     },
+     "verification_status": "VERIFIED"
+    },
+    "Q1": {
+     "industry_name": "複合サービス事業（郵便局）",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "missing_status": "公表なし"
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "missing_status": "秘匿"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "Q2": {
+     "industry_name": "複合サービス事業（協同組合）",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 8153
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "missing_status": "秘匿"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "R1": {
+     "industry_name": "サービス業（政治・経済・文化団体，宗教）",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "missing_status": "公表なし"
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 749
+     },
+     "verification_status": "VERIFIED"
+    },
+    "R2": {
+     "industry_name": "サービス業（政治・経済・文化団体，宗教を除く）",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 69621
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "value": 33962
+     },
+     "verification_status": "VERIFIED"
+    },
+    "S": {
+     "industry_name": "公務（他に分類されるものを除く）",
+     "sector": "第3次",
+     "sales": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "missing_status": "該当なし"
+     },
+     "value_added": {
+      "source": "令和3年経済センサス‐活動調査 第2-1表(b3_002_1.xlsx)・第2-2表(b3_002_2.xlsx)",
+      "reference_date": "2020年1年間（調査基準日2021-06-01）",
+      "unit": "百万円",
+      "missing_status": "該当なし"
+     },
+     "verification_status": "VERIFIED"
+    }
+   },
+   "note": "経済センサス活動調査2021 第2-1表(売上)・第2-2表(純付加価値額)。金額は2020年1年間の値、単位は百万円。"
+  },
+  "industry_resident_I2": {
+   "by_industry": {
+    "A": {
+     "sector": "第一次",
+     "workers_resident": {
+      "value": 3335,
+      "source": "国勢調査 2020（令和2年）就業状態等基本集計 第5-3表",
+      "reference_date": "2020-10-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "B": {
+     "sector": "第一次",
+     "workers_resident": {
+      "value": 5,
+      "source": "国勢調査 2020（令和2年）就業状態等基本集計 第5-3表",
+      "reference_date": "2020-10-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "C": {
+     "sector": "第二次",
+     "workers_resident": {
+      "value": 7,
+      "source": "国勢調査 2020（令和2年）就業状態等基本集計 第5-3表",
+      "reference_date": "2020-10-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "D": {
+     "sector": "第二次",
+     "workers_resident": {
+      "value": 5680,
+      "source": "国勢調査 2020（令和2年）就業状態等基本集計 第5-3表",
+      "reference_date": "2020-10-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "E": {
+     "sector": "第二次",
+     "workers_resident": {
+      "value": 34677,
+      "source": "国勢調査 2020（令和2年）就業状態等基本集計 第5-3表",
+      "reference_date": "2020-10-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "F": {
+     "sector": "第三次",
+     "workers_resident": {
+      "value": 309,
+      "source": "国勢調査 2020（令和2年）就業状態等基本集計 第5-3表",
+      "reference_date": "2020-10-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "G": {
+     "sector": "第三次",
+     "workers_resident": {
+      "value": 1108,
+      "source": "国勢調査 2020（令和2年）就業状態等基本集計 第5-3表",
+      "reference_date": "2020-10-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "H": {
+     "sector": "第三次",
+     "workers_resident": {
+      "value": 5924,
+      "source": "国勢調査 2020（令和2年）就業状態等基本集計 第5-3表",
+      "reference_date": "2020-10-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "I": {
+     "sector": "第三次",
+     "workers_resident": {
+      "value": 13937,
+      "source": "国勢調査 2020（令和2年）就業状態等基本集計 第5-3表",
+      "reference_date": "2020-10-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "J": {
+     "sector": "第三次",
+     "workers_resident": {
+      "value": 1671,
+      "source": "国勢調査 2020（令和2年）就業状態等基本集計 第5-3表",
+      "reference_date": "2020-10-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "K": {
+     "sector": "第三次",
+     "workers_resident": {
+      "value": 1208,
+      "source": "国勢調査 2020（令和2年）就業状態等基本集計 第5-3表",
+      "reference_date": "2020-10-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "L": {
+     "sector": "第三次",
+     "workers_resident": {
+      "value": 2743,
+      "source": "国勢調査 2020（令和2年）就業状態等基本集計 第5-3表",
+      "reference_date": "2020-10-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "M": {
+     "sector": "第三次",
+     "workers_resident": {
+      "value": 4713,
+      "source": "国勢調査 2020（令和2年）就業状態等基本集計 第5-3表",
+      "reference_date": "2020-10-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "N": {
+     "sector": "第三次",
+     "workers_resident": {
+      "value": 3179,
+      "source": "国勢調査 2020（令和2年）就業状態等基本集計 第5-3表",
+      "reference_date": "2020-10-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "O": {
+     "sector": "第三次",
+     "workers_resident": {
+      "value": 4572,
+      "source": "国勢調査 2020（令和2年）就業状態等基本集計 第5-3表",
+      "reference_date": "2020-10-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "P": {
+     "sector": "第三次",
+     "workers_resident": {
+      "value": 12022,
+      "source": "国勢調査 2020（令和2年）就業状態等基本集計 第5-3表",
+      "reference_date": "2020-10-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "Q": {
+     "sector": "第三次",
+     "workers_resident": {
+      "value": 539,
+      "source": "国勢調査 2020（令和2年）就業状態等基本集計 第5-3表",
+      "reference_date": "2020-10-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "R": {
+     "sector": "第三次",
+     "workers_resident": {
+      "value": 5342,
+      "source": "国勢調査 2020（令和2年）就業状態等基本集計 第5-3表",
+      "reference_date": "2020-10-01"
+     },
+     "verification_status": "VERIFIED"
+    },
+    "S": {
+     "sector": "第三次",
+     "workers_resident": {
+      "value": 2209,
+      "source": "国勢調査 2020（令和2年）就業状態等基本集計 第5-3表",
+      "reference_date": "2020-10-01"
+     },
+     "verification_status": "VERIFIED"
+    }
+   }
+  },
+  "land_nature_N1": {
+   "indicators": {
+    "area_total": {
+     "item_name": "総面積",
+     "unit": "km2",
+     "value_type": "公表値",
+     "block": "地勢",
+     "source": "国土地理院 全国都道府県市区町村別面積調",
+     "source_detail": "基礎・人口の面積（面積調 令和8年7月1日現在）",
+     "reference_date": "2026-07-01",
+     "value": 175.54,
+     "verification_status": "VERIFIED"
+    },
+    "elev_mean": {
+     "item_name": "平均標高",
+     "unit": "m",
+     "value_type": "集計値",
+     "block": "地勢",
+     "source": "国土数値情報 標高・傾斜度5次メッシュ（G04-d、2011年度版）",
+     "source_detail": "5次メッシュ（250m）重心の自治体内包判定で集計。平均標高・平均傾斜は自治体内メッシュ値の単純平均、最高・最低は最大・最小。海面下コード等は原データ仕様どおり",
+     "reference_date": "2011",
+     "value": 56.7,
+     "verification_status": "VERIFIED"
+    },
+    "elev_max": {
+     "item_name": "最高標高",
+     "unit": "m",
+     "value_type": "集計値",
+     "block": "地勢",
+     "source": "国土数値情報 標高・傾斜度5次メッシュ（G04-d、2011年度版）",
+     "source_detail": "5次メッシュ（250m）重心の自治体内包判定で集計。平均標高・平均傾斜は自治体内メッシュ値の単純平均、最高・最低は最大・最小。海面下コード等は原データ仕様どおり",
+     "reference_date": "2011",
+     "value": 273.8,
+     "verification_status": "VERIFIED"
+    },
+    "elev_min": {
+     "item_name": "最低標高",
+     "unit": "m",
+     "value_type": "集計値",
+     "block": "地勢",
+     "source": "国土数値情報 標高・傾斜度5次メッシュ（G04-d、2011年度版）",
+     "source_detail": "5次メッシュ（250m）重心の自治体内包判定で集計。平均標高・平均傾斜は自治体内メッシュ値の単純平均、最高・最低は最大・最小。海面下コード等は原データ仕様どおり",
+     "reference_date": "2011",
+     "value": 25.2,
+     "verification_status": "VERIFIED"
+    },
+    "slope_mean": {
+     "item_name": "平均傾斜角度",
+     "unit": "度",
+     "value_type": "集計値",
+     "block": "地勢",
+     "source": "国土数値情報 標高・傾斜度5次メッシュ（G04-d、2011年度版）",
+     "source_detail": "5次メッシュ（250m）重心の自治体内包判定で集計。平均標高・平均傾斜は自治体内メッシュ値の単純平均、最高・最低は最大・最小。海面下コード等は原データ仕様どおり",
+     "reference_date": "2011",
+     "value": 1.5,
+     "verification_status": "VERIFIED"
+    },
+    "forest_land_ratio": {
+     "item_name": "林野率",
+     "unit": "%",
+     "value_type": "公表値",
+     "block": "被覆",
+     "source": "農林水産省 2025年農林業センサス 農山村地域調査",
+     "source_detail": "市区町村別私有林人工林面積及び林野率（MAFF公表Excel）",
+     "reference_date": "2025-02-01",
+     "value": 5.1,
+     "verification_status": "VERIFIED"
+    },
+    "private_artificial_forest_area": {
+     "item_name": "私有林人工林面積",
+     "unit": "ha",
+     "value_type": "公表値",
+     "block": "被覆",
+     "source": "農林水産省 2025年農林業センサス 農山村地域調査",
+     "source_detail": "市区町村別私有林人工林面積及び林野率（MAFF公表Excel）",
+     "reference_date": "2025-02-01",
+     "value": 286,
+     "verification_status": "VERIFIED"
+    },
+    "cultivated_area_physical": {
+     "item_name": "耕地面積（物理ベース）",
+     "unit": "ha",
+     "value_type": "公表値",
+     "block": "被覆",
+     "source": "農林水産省 2025年農林業センサス 農山村地域調査",
+     "source_detail": "農業集落別データ SA7002 地域調査_耕地面積（市区町村集計行。田+畑、2025年は樹園地を畑に含む）",
+     "reference_date": "2025-02-01",
+     "value": 5476,
+     "verification_status": "VERIFIED"
+    },
+    "cover_paddy_share": {
+     "item_name": "土地利用構成・田",
+     "unit": "%",
+     "value_type": "集計値",
+     "block": "被覆",
+     "source": "国土数値情報 土地利用細分メッシュ（L03-b、2021年度版、製品仕様書第3.1版）",
+     "source_detail": "100mメッシュ重心の自治体内包判定で種別ごとに集計し、陸域セル（海水域1500を除く）に対する構成比。2021年度版の整備範囲は公式仕様書では関東・北陸・甲信越・東海・近畿・中国・四国・九州とされるが、実際の配布ファイル（119ブロック）には沖縄県全域と福島県・山形県の一部にかかるブロックも含まれており、本集計は配布ファイル基準",
+     "reference_date": "2021",
+     "value": 17.7,
+     "verification_status": "VERIFIED"
+    },
+    "cover_field_share": {
+     "item_name": "土地利用構成・その他の農用地",
+     "unit": "%",
+     "value_type": "集計値",
+     "block": "被覆",
+     "source": "国土数値情報 土地利用細分メッシュ（L03-b、2021年度版、製品仕様書第3.1版）",
+     "source_detail": "100mメッシュ重心の自治体内包判定で種別ごとに集計し、陸域セル（海水域1500を除く）に対する構成比。2021年度版の整備範囲は公式仕様書では関東・北陸・甲信越・東海・近畿・中国・四国・九州とされるが、実際の配布ファイル（119ブロック）には沖縄県全域と福島県・山形県の一部にかかるブロックも含まれており、本集計は配布ファイル基準",
+     "reference_date": "2021",
+     "value": 21.7,
+     "verification_status": "VERIFIED"
+    },
+    "cover_forest_share": {
+     "item_name": "土地利用構成・森林",
+     "unit": "%",
+     "value_type": "集計値",
+     "block": "被覆",
+     "source": "国土数値情報 土地利用細分メッシュ（L03-b、2021年度版、製品仕様書第3.1版）",
+     "source_detail": "100mメッシュ重心の自治体内包判定で種別ごとに集計し、陸域セル（海水域1500を除く）に対する構成比。2021年度版の整備範囲は公式仕様書では関東・北陸・甲信越・東海・近畿・中国・四国・九州とされるが、実際の配布ファイル（119ブロック）には沖縄県全域と福島県・山形県の一部にかかるブロックも含まれており、本集計は配布ファイル基準",
+     "reference_date": "2021",
+     "value": 6.0,
+     "verification_status": "VERIFIED"
+    },
+    "cover_built_share": {
+     "item_name": "土地利用構成・建物用地",
+     "unit": "%",
+     "value_type": "集計値",
+     "block": "被覆",
+     "source": "国土数値情報 土地利用細分メッシュ（L03-b、2021年度版、製品仕様書第3.1版）",
+     "source_detail": "100mメッシュ重心の自治体内包判定で種別ごとに集計し、陸域セル（海水域1500を除く）に対する構成比。2021年度版の整備範囲は公式仕様書では関東・北陸・甲信越・東海・近畿・中国・四国・九州とされるが、実際の配布ファイル（119ブロック）には沖縄県全域と福島県・山形県の一部にかかるブロックも含まれており、本集計は配布ファイル基準",
+     "reference_date": "2021",
+     "value": 41.9,
+     "verification_status": "VERIFIED"
+    },
+    "cover_transport_share": {
+     "item_name": "土地利用構成・幹線交通用地（道路・鉄道）",
+     "unit": "%",
+     "value_type": "集計値",
+     "block": "被覆",
+     "source": "国土数値情報 土地利用細分メッシュ（L03-b、2021年度版、製品仕様書第3.1版）",
+     "source_detail": "100mメッシュ重心の自治体内包判定で種別ごとに集計し、陸域セル（海水域1500を除く）に対する構成比。2021年度版の整備範囲は公式仕様書では関東・北陸・甲信越・東海・近畿・中国・四国・九州とされるが、実際の配布ファイル（119ブロック）には沖縄県全域と福島県・山形県の一部にかかるブロックも含まれており、本集計は配布ファイル基準",
+     "reference_date": "2021",
+     "value": 2.6,
+     "verification_status": "VERIFIED"
+    },
+    "cover_water_share": {
+     "item_name": "土地利用構成・河川地及び湖沼",
+     "unit": "%",
+     "value_type": "集計値",
+     "block": "被覆",
+     "source": "国土数値情報 土地利用細分メッシュ（L03-b、2021年度版、製品仕様書第3.1版）",
+     "source_detail": "100mメッシュ重心の自治体内包判定で種別ごとに集計し、陸域セル（海水域1500を除く）に対する構成比。2021年度版の整備範囲は公式仕様書では関東・北陸・甲信越・東海・近畿・中国・四国・九州とされるが、実際の配布ファイル（119ブロック）には沖縄県全域と福島県・山形県の一部にかかるブロックも含まれており、本集計は配布ファイル基準",
+     "reference_date": "2021",
+     "value": 2.8,
+     "verification_status": "VERIFIED"
+    },
+    "cover_other_share": {
+     "item_name": "土地利用構成・その他（荒地・その他の用地・海浜・ゴルフ場）",
+     "unit": "%",
+     "value_type": "集計値",
+     "block": "被覆",
+     "source": "国土数値情報 土地利用細分メッシュ（L03-b、2021年度版、製品仕様書第3.1版）",
+     "source_detail": "100mメッシュ重心の自治体内包判定で種別ごとに集計し、陸域セル（海水域1500を除く）に対する構成比。2021年度版の整備範囲は公式仕様書では関東・北陸・甲信越・東海・近畿・中国・四国・九州とされるが、実際の配布ファイル（119ブロック）には沖縄県全域と福島県・山形県の一部にかかるブロックも含まれており、本集計は配布ファイル基準",
+     "reference_date": "2021",
+     "value": 7.3,
+     "verification_status": "VERIFIED"
+    },
+    "clim_temp_avg": {
+     "item_name": "年平均気温（平年値）",
+     "unit": "℃",
+     "value_type": "集計値",
+     "block": "自然条件",
+     "source": "国土数値情報 平年値メッシュ（G02、2022年度版。原典：気象庁 メッシュ平年値2020）",
+     "source_detail": "3次メッシュ（1km）重心の自治体内包判定で集計。自治体内メッシュ値の単純平均。平年値は1991-2020年の30年平均（特定年の実測値ではない）。欠損値999999は除外",
+     "reference_date": "1991-2020",
+     "value": 15.1,
+     "verification_status": "VERIFIED"
+    },
+    "clim_precip_year": {
+     "item_name": "年降水量（平年値）",
+     "unit": "mm",
+     "value_type": "集計値",
+     "block": "自然条件",
+     "source": "国土数値情報 平年値メッシュ（G02、2022年度版。原典：気象庁 メッシュ平年値2020）",
+     "source_detail": "3次メッシュ（1km）重心の自治体内包判定で集計。自治体内メッシュ値の単純平均。平年値は1991-2020年の30年平均（特定年の実測値ではない）。欠損値999999は除外",
+     "reference_date": "1991-2020",
+     "value": 1197.0,
+     "verification_status": "VERIFIED"
+    },
+    "clim_snow_max": {
+     "item_name": "年最深積雪（平年値）",
+     "unit": "cm",
+     "value_type": "集計値",
+     "block": "自然条件",
+     "source": "国土数値情報 平年値メッシュ（G02、2022年度版。原典：気象庁 メッシュ平年値2020）",
+     "source_detail": "3次メッシュ（1km）重心の自治体内包判定で集計。自治体内メッシュ値の単純平均。平年値は1991-2020年の30年平均（特定年の実測値ではない）。欠損値999999は除外",
+     "reference_date": "1991-2020",
+     "value": 6.0,
+     "verification_status": "VERIFIED"
+    },
+    "clim_sunshine_year": {
+     "item_name": "年日照時間（平年値）",
+     "unit": "時間",
+     "value_type": "集計値",
+     "block": "自然条件",
+     "source": "国土数値情報 平年値メッシュ（G02、2022年度版。原典：気象庁 メッシュ平年値2020）",
+     "source_detail": "3次メッシュ（1km）重心の自治体内包判定で集計。自治体内メッシュ値の単純平均。平年値は1991-2020年の30年平均（特定年の実測値ではない）。欠損値999999は除外",
+     "reference_date": "1991-2020",
+     "value": 2145.0,
+     "verification_status": "VERIFIED"
+    },
+    "taxed_area_paddy": {
+     "item_name": "課税地積・田",
+     "unit": "m2",
+     "value_type": "公表値",
+     "block": "課税地積",
+     "source": "総務省 固定資産の価格等の概要調書（令和7年度）土地・市町村別内訳",
+     "source_detail": "第2表 総括表 地積・評価総地積（㎡）。その他=合計-(田+畑+宅地+山林)、牧場・原野・池沼・雑種地等を含む",
+     "reference_date": "2025-01-01",
+     "value": 25184113,
+     "verification_status": "VERIFIED"
+    },
+    "taxed_area_field": {
+     "item_name": "課税地積・畑",
+     "unit": "m2",
+     "value_type": "公表値",
+     "block": "課税地積",
+     "source": "総務省 固定資産の価格等の概要調書（令和7年度）土地・市町村別内訳",
+     "source_detail": "第2表 総括表 地積・評価総地積（㎡）。その他=合計-(田+畑+宅地+山林)、牧場・原野・池沼・雑種地等を含む",
+     "reference_date": "2025-01-01",
+     "value": 37698174,
+     "verification_status": "VERIFIED"
+    },
+    "taxed_area_residential": {
+     "item_name": "課税地積・宅地",
+     "unit": "m2",
+     "value_type": "公表値",
+     "block": "課税地積",
+     "source": "総務省 固定資産の価格等の概要調書（令和7年度）土地・市町村別内訳",
+     "source_detail": "第2表 総括表 地積・評価総地積（㎡）。その他=合計-(田+畑+宅地+山林)、牧場・原野・池沼・雑種地等を含む",
+     "reference_date": "2025-01-01",
+     "value": 53577090,
+     "verification_status": "VERIFIED"
+    },
+    "taxed_area_forest": {
+     "item_name": "課税地積・山林",
+     "unit": "m2",
+     "value_type": "公表値",
+     "block": "課税地積",
+     "source": "総務省 固定資産の価格等の概要調書（令和7年度）土地・市町村別内訳",
+     "source_detail": "第2表 総括表 地積・評価総地積（㎡）。その他=合計-(田+畑+宅地+山林)、牧場・原野・池沼・雑種地等を含む",
+     "reference_date": "2025-01-01",
+     "value": 4581934,
+     "verification_status": "VERIFIED"
+    },
+    "taxed_area_other": {
+     "item_name": "課税地積・その他",
+     "unit": "m2",
+     "value_type": "公表値",
+     "block": "課税地積",
+     "source": "総務省 固定資産の価格等の概要調書（令和7年度）土地・市町村別内訳",
+     "source_detail": "第2表 総括表 地積・評価総地積（㎡）。その他=合計-(田+畑+宅地+山林)、牧場・原野・池沼・雑種地等を含む",
+     "reference_date": "2025-01-01",
+     "value": 10089472,
+     "verification_status": "VERIFIED"
+    }
+   },
+   "note": "面積の正は国土地理院の面積調。SSDSは可住地面積のみ定義明記で併記。2025年森林絶対面積3項目は未公表、課税地積の牧場・原野2項目は合算公表のみで未収録"
+  },
+  "society_S1": {
+   "indicators": {
+    "social_education_exp_k_yen": {
+     "item_name": "社会教育費（市町村財政）",
+     "unit": "千円",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 1302050202010010116）",
+     "reference_date": "2022年度",
+     "stage": "第1段",
+     "value": 1731339,
+     "verification_status": "VERIFIED"
+    },
+    "education_exp_k_yen": {
+     "item_name": "教育費（市町村財政）",
+     "unit": "千円",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 1302050202010010110）",
+     "reference_date": "2022年度",
+     "stage": "第1段",
+     "value": 15692129,
+     "verification_status": "VERIFIED"
+    },
+    "foreign_pop": {
+     "item_name": "外国人人口",
+     "unit": "人",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 0201100001000010000）",
+     "reference_date": "2020年",
+     "stage": "第1段",
+     "value": 10992,
+     "verification_status": "VERIFIED"
+    },
+    "households_total": {
+     "item_name": "世帯数（総数）",
+     "unit": "世帯",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（国勢調査）（指標コード: 0202000000000010000）",
+     "reference_date": "2025年",
+     "stage": "第1段",
+     "value": 96436,
+     "verification_status": "VERIFIED"
+    },
+    "households_nuclear": {
+     "item_name": "核家族世帯数",
+     "unit": "世帯",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（国勢調査）（指標コード: 0202010101000010020）",
+     "reference_date": "2025年",
+     "stage": "第1段",
+     "value": 53246,
+     "verification_status": "VERIFIED"
+    },
+    "households_single": {
+     "item_name": "単独世帯数",
+     "unit": "世帯",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（国勢調査）（指標コード: 0202010103000010020）",
+     "reference_date": "2025年",
+     "stage": "第1段",
+     "value": 35976,
+     "verification_status": "VERIFIED"
+    },
+    "marriages_count": {
+     "item_name": "婚姻件数",
+     "unit": "組",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 0203070000000010010）",
+     "reference_date": "2023年",
+     "stage": "第1段",
+     "value": 746,
+     "verification_status": "VERIFIED"
+    },
+    "divorces_count": {
+     "item_name": "離婚件数",
+     "unit": "組",
+     "value_type": "公表値",
+     "source": "総務省統計局 統計ダッシュボードAPI（社会・人口統計体系）（指標コード: 0203080100000010010）",
+     "reference_date": "2023年",
+     "stage": "第1段",
+     "value": 360,
+     "verification_status": "VERIFIED"
+    },
+    "heisei_merger_flag": {
+     "item_name": "平成の合併（H11以降）経験フラグ",
+     "unit": "Y/N",
+     "value_type": "公表値",
+     "source": "総務省 市町村合併資料集（平成11年度以降の市町村合併の実績・県順一覧 000283317.xls）",
+     "reference_date": "平成11年4月1日〜2014-04-05",
+     "stage": "第2段",
+     "value": "Y",
+     "verification_status": "VERIFIED"
+    },
+    "heisei_latest_merger_date": {
+     "item_name": "平成の合併（H11以降）最新合併期日",
+     "unit": "YYYY-MM-DD",
+     "value_type": "公表値",
+     "source": "総務省 市町村合併資料集（平成11年度以降の市町村合併の実績・県順一覧 000283317.xls）",
+     "reference_date": "平成11年4月1日〜2014-04-05",
+     "stage": "第2段",
+     "value": "2005-03-28",
+     "verification_status": "VERIFIED"
+    },
+    "heisei_latest_merger_type": {
+     "item_name": "平成の合併（H11以降）最新合併方式",
+     "unit": "区分",
+     "value_type": "公表値",
+     "source": "総務省 市町村合併資料集（平成11年度以降の市町村合併の実績・県順一覧 000283317.xls）",
+     "reference_date": "平成11年4月1日〜2014-04-05",
+     "stage": "第2段",
+     "value": "新設",
+     "verification_status": "VERIFIED"
+    },
+    "world_heritage_flag": {
+     "item_name": "世界遺産所在自治体フラグ",
+     "unit": "Y/N",
+     "value_type": "フラグ",
+     "source": "文化庁 日本の世界遺産一覧（令和8年・全27件）＋各資産公式所在情報",
+     "reference_date": "2026",
+     "stage": "第3段",
+     "value": "N",
+     "verification_status": "VERIFIED"
+    },
+    "world_heritage_count": {
+     "item_name": "世界遺産所在件数",
+     "unit": "件",
+     "value_type": "件数",
+     "source": "文化庁 日本の世界遺産一覧（令和8年・全27件）＋各資産公式所在情報",
+     "reference_date": "2026",
+     "stage": "第3段",
+     "value": 0,
+     "verification_status": "VERIFIED"
+    },
+    "japan_heritage_secretariat_flag": {
+     "item_name": "日本遺産_協議会事務局所在自治体フラグ",
+     "unit": "Y/N",
+     "value_type": "フラグ",
+     "source": "文化庁 日本遺産認定地域事務局連絡先一覧PDF（令和8年度・全104件）",
+     "reference_date": "2026",
+     "stage": "第3段",
+     "value": "N",
+     "verification_status": "VERIFIED"
+    }
+   },
+   "note": "社会教育費・世帯構成・婚姻離婚等の地域社会の指標、平成の大合併履歴、世界遺産・日本遺産フラグを収録。国指定文化財の市町村別件数と博物館数は、公的統計に一括取得できる形が無く未収録"
+  },
+  "support03": {
+   "indicators": {
+    "1_医療費助成": {
+     "value": "Y（18歳年度末まで・所得制限なし）",
+     "source": "全国版03マスター(自治体公式資料の個別確認)",
+     "reference_date": "2026-12-13 00:00:00"
+    },
+    "2_障害者支援": {
+     "value": "Y 福祉タクシー券の交付（1枚500円・1回最大2枚・年24枚）等",
+     "source": "全国版03マスター(自治体公式資料の個別確認)",
+     "reference_date": "2026-12-13 00:00:00"
+    },
+    "3_起業創業支援": {
+     "value": "Y 空き店舗対策家賃支援事業補助金／空き店舗対策リフォーム支援事業補助金（指定区域の空き店舗を賃借して開設する商業者等の家賃の一部を補助（令和8年度の受付は終了））",
+     "source": "全国版03マスター(自治体公式資料の個別確認)",
+     "reference_date": "2026-12-13 00:00:00"
+    },
+    "4_高齢者支援": {
+     "value": "Y 長寿祝金（77歳1万円・88歳1万円・100歳5万円）、はりきゅうマッサージ受療券（年4回×1,000円）、高齢者地域福祉自立支援事業等",
+     "source": "全国版03マスター(自治体公式資料の個別確認)",
+     "reference_date": "2026-12-13 00:00:00"
+    },
+    "5_中小企業支援": {
+     "value": "Y 太田市制度融資（小口資金1250万円・設備近代化資金3000万円年1.6%以内・経営安定資金・季節資金）",
+     "source": "全国版03マスター(自治体公式資料の個別確認)",
+     "reference_date": "2026-12-13 00:00:00"
+    },
+    "6_空き家対策": {
+     "value": "Y 空き家バンクあり／空家等除却補助(1/2・上限60万円)／住宅リフォーム支援(最大20万円・バンク物件要件緩和)",
+     "source": "全国版03マスター(自治体公式資料の個別確認)",
+     "reference_date": "2026-12-13 00:00:00"
+    },
+    "7_防災耐震補助": {
+     "value": "Y 木造住宅耐震診断派遣・耐震改修補助金（全部4/5上限100万円・シェルター等1/2上限60万円）・ブロック塀等撤去費補助",
+     "source": "全国版03マスター(自治体公式資料の個別確認)",
+     "reference_date": "2026-12-13 00:00:00"
+    },
+    "8_移住定住支援": {
+     "value": "Y 群馬県移住支援金事業（移住支援金：世帯100万円・単身60万円・18歳未満加算30万円～）",
+     "source": "全国版03マスター(自治体公式資料の個別確認)",
+     "reference_date": "2026-12-13 00:00:00"
+    },
+    "9_出産子育て支援": {
+     "value": "Y おむつ給付事業（市内保育園等に通う0〜1歳児におむつ・おしり拭き使い放題支給）・低所得世帯卒業時給付事業等",
+     "source": "全国版03マスター(自治体公式資料の個別確認)",
+     "reference_date": "2026-12-13 00:00:00"
+    },
+    "10_住宅取得改修補助": {
+     "value": "Y 令和8年度太田市住宅リフォーム支援事業補助金（対象工事費の30％・最大20万円分のOTACO付与）",
+     "source": "全国版03マスター(自治体公式資料の個別確認)",
+     "reference_date": "2026-12-13 00:00:00"
+    },
+    "11_教育費支援": {
+     "value": "Y R8年度市立小・中（太田中除く）・義務教育学校給食費無料化、市立外・太田中・アレルギー対象助成（年小45000円・中55000円OTACO）",
+     "source": "全国版03マスター(自治体公式資料の個別確認)",
+     "reference_date": "2026-12-13 00:00:00"
+    },
+    "12_省エネ環境補助": {
+     "value": "Y 令和8年度住宅用再エネ機器導入報奨金（太陽光2〜7kW未満5万円/7kW以上7万円・蓄電池4kWh以上5万円・OTACO支給）",
+     "source": "全国版03マスター(自治体公式資料の個別確認)",
+     "reference_date": "2026-12-13 00:00:00"
+    },
+    "13_農業支援_単独枠": {
+     "value": "Y 太田市大型農業機械導入支援事業費補助金・農業機械施設整備事業費補助金・鳥獣害対策防護柵等購入費補助（税抜半額）",
+     "source": "全国版03マスター(自治体公式資料の個別確認)",
+     "reference_date": "2026-12-13 00:00:00"
+    }
+   },
+   "official_url": "https://www.city.ota.gunma.jp/",
+   "note": "支援制度の有無と条件の事実データ（自治体公式資料の個別確認）。制度は年度や予算で変わるため、最新の条件は公式ページで確認すること。各項目の reference_date が確認日。"
+  }
+ },
+ "_meta": {
+  "unofficial": true,
+  "note": "個人制作の非公式データです。公式発表として表示せず、一次情報を確認してください。",
+  "scope": "初回公開分：公的統計由来の層のみ（base01全国共通項目・インフラ・産業・土地自然・社会）",
+  "generated_at": "2026-12-27"
+ }
+}
